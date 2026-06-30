@@ -1,0 +1,29 @@
+# macOS / editor
+.DS_Store
+__MACOSX/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Slurm / logs
+slurm_logs/
+*.out
+*.err
+*.161558*
+*.161560*
+*.164006*
+
+# Simulation outputs
+3_output/
+
+# Large binary inputs (regenerate via scripts)
+*.nc
+*.tif
+*.tiff
+*.zip
+*.psv
+*.parquet
+
+# Keep small JSON summaries
+!**/*_summary.json
+!**/*fraction*.json

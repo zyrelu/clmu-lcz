@@ -1,0 +1,371 @@
+{
+  "city": "Rome",
+  "lon": 12.5,
+  "lat": 41.9,
+  "param_mode": "lcz85-usurf1km",
+  "lcz_fractions_percent": {
+    "1": 0.0,
+    "2": 5.498281786941581,
+    "3": 0.3436426116838488,
+    "4": 0.0,
+    "5": 3.436426116838488,
+    "6": 69.0721649484536,
+    "7": 0.0,
+    "8": 19.587628865979383,
+    "9": 2.0618556701030926,
+    "10": 0.0
+  },
+  "active_lcz_classes": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9
+  ],
+  "output_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Rome_detailed_simyr2000_c250623lcz85usurf.nc",
+  "template_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Rome_detailed_simyr2000_c240702cesm.nc",
+  "pct_urban_sum": 100.0,
+  "overlay": {
+    "lcz_1km_tif": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/processed_data/built_lcz-hybrid_85pct_1km_reprojected.tif",
+    "usurf_zip": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/raw_data/U-Surf/USurf_1km_geotiff_v1.1.zip",
+    "gurs_tif": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/raw_data/GURS/GURS_2020.tif",
+    "use_gurs_mask": true,
+    "window_km": 25.0,
+    "half_px": 25,
+    "window_pixels": 51,
+    "cells_lcz_urban": 1166,
+    "cells_gurs_urban": 615,
+    "cells_city_mask": 291,
+    "total_cells": 2601,
+    "center_rowcol": [
+      5354,
+      21429
+    ],
+    "lcz_histogram_percent": {
+      "2": 5.4983,
+      "3": 0.3436,
+      "5": 3.4364,
+      "6": 69.0722,
+      "8": 19.5876,
+      "9": 2.0619
+    },
+    "usurf_layer_stats": {
+      "HT_ROOF": {
+        "n_valid": 291
+      },
+      "CANYON_HWR": {
+        "n_valid": 291
+      },
+      "WIND_HGT_CANYON": {
+        "n_valid": 291
+      },
+      "WTLUNIT_ROOF": {
+        "n_valid": 291
+      },
+      "WTROAD_PERV": {
+        "n_valid": 291
+      },
+      "ALB_ROOF": {
+        "n_valid": 291
+      },
+      "ALB_WALL": {
+        "n_valid": 291
+      },
+      "ALB_IMPROAD": {
+        "n_valid": 291
+      },
+      "ALB_PERROAD": {
+        "n_valid": 291
+      },
+      "EM_ROOF": {
+        "n_valid": 291
+      },
+      "EM_WALL": {
+        "n_valid": 291
+      },
+      "EM_IMPROAD": {
+        "n_valid": 291
+      },
+      "EM_PERROAD": {
+        "n_valid": 291
+      }
+    },
+    "per_lcz_param_keys": {
+      "2": [
+        "ALB_IMPROAD",
+        "ALB_PERROAD",
+        "ALB_ROOF",
+        "ALB_WALL",
+        "CANYON_HWR",
+        "EM_IMPROAD",
+        "EM_PERROAD",
+        "EM_ROOF",
+        "EM_WALL",
+        "HT_ROOF",
+        "WIND_HGT_CANYON",
+        "WTLUNIT_ROOF",
+        "WTROAD_PERV"
+      ],
+      "3": [
+        "ALB_IMPROAD",
+        "ALB_PERROAD",
+        "ALB_ROOF",
+        "ALB_WALL",
+        "CANYON_HWR",
+        "EM_IMPROAD",
+        "EM_PERROAD",
+        "EM_ROOF",
+        "EM_WALL",
+        "HT_ROOF",
+        "WIND_HGT_CANYON",
+        "WTLUNIT_ROOF",
+        "WTROAD_PERV"
+      ],
+      "5": [
+        "ALB_IMPROAD",
+        "ALB_PERROAD",
+        "ALB_ROOF",
+        "ALB_WALL",
+        "CANYON_HWR",
+        "EM_IMPROAD",
+        "EM_PERROAD",
+        "EM_ROOF",
+        "EM_WALL",
+        "HT_ROOF",
+        "WIND_HGT_CANYON",
+        "WTLUNIT_ROOF",
+        "WTROAD_PERV"
+      ],
+      "6": [
+        "ALB_IMPROAD",
+        "ALB_PERROAD",
+        "ALB_ROOF",
+        "ALB_WALL",
+        "CANYON_HWR",
+        "EM_IMPROAD",
+        "EM_PERROAD",
+        "EM_ROOF",
+        "EM_WALL",
+        "HT_ROOF",
+        "WIND_HGT_CANYON",
+        "WTLUNIT_ROOF",
+        "WTROAD_PERV"
+      ],
+      "8": [
+        "ALB_IMPROAD",
+        "ALB_PERROAD",
+        "ALB_ROOF",
+        "ALB_WALL",
+        "CANYON_HWR",
+        "EM_IMPROAD",
+        "EM_PERROAD",
+        "EM_ROOF",
+        "EM_WALL",
+        "HT_ROOF",
+        "WIND_HGT_CANYON",
+        "WTLUNIT_ROOF",
+        "WTROAD_PERV"
+      ],
+      "9": [
+        "ALB_IMPROAD",
+        "ALB_PERROAD",
+        "ALB_ROOF",
+        "ALB_WALL",
+        "CANYON_HWR",
+        "EM_IMPROAD",
+        "EM_PERROAD",
+        "EM_ROOF",
+        "EM_WALL",
+        "HT_ROOF",
+        "WIND_HGT_CANYON",
+        "WTLUNIT_ROOF",
+        "WTROAD_PERV"
+      ]
+    }
+  },
+  "usurf_per_lcz": {
+    "2": {
+      "HT_ROOF": 23.53275430202484,
+      "CANYON_HWR": 1.7633046692309216,
+      "WIND_HGT_CANYON": 11.76637715101242,
+      "WTLUNIT_ROOF": 0.5398630523768508,
+      "WTROAD_PERV": 0.21481772383303577,
+      "ALB_ROOF": 0.1394784494164681,
+      "ALB_WALL": 0.33256512242369884,
+      "ALB_IMPROAD": 0.12180650340220367,
+      "ALB_PERROAD": 0.11909254760043747,
+      "EM_ROOF": 0.9730077773809234,
+      "EM_WALL": 0.9698701809933428,
+      "EM_IMPROAD": 0.9730066068178742,
+      "EM_PERROAD": 0.9737044647014316
+    },
+    "3": {
+      "HT_ROOF": 19.89211082458496,
+      "CANYON_HWR": 1.533724070032795,
+      "WIND_HGT_CANYON": 9.94605541229248,
+      "WTLUNIT_ROOF": 0.48199565791427096,
+      "WTROAD_PERV": 0.22329718806960305,
+      "ALB_ROOF": 0.14161120746678146,
+      "ALB_WALL": 0.3376503592116757,
+      "ALB_IMPROAD": 0.12697510770066292,
+      "ALB_PERROAD": 0.11542892325758156,
+      "EM_ROOF": 0.9758242094670286,
+      "EM_WALL": 0.97,
+      "EM_IMPROAD": 0.9762485690528245,
+      "EM_PERROAD": 0.9766555705220511
+    },
+    "5": {
+      "HT_ROOF": 20.48254737854004,
+      "CANYON_HWR": 0.5842796510422062,
+      "WIND_HGT_CANYON": 10.24127368927002,
+      "WTLUNIT_ROOF": 0.26319948586309905,
+      "WTROAD_PERV": 0.5460151481960415,
+      "ALB_ROOF": 0.13450000163510903,
+      "ALB_WALL": 0.32069477182248113,
+      "ALB_IMPROAD": 0.12162440211642431,
+      "ALB_PERROAD": 0.12291791014078561,
+      "EM_ROOF": 0.9747777856931096,
+      "EM_WALL": 0.9700000000000001,
+      "EM_IMPROAD": 0.9748316395559964,
+      "EM_PERROAD": 0.9752515797699646
+    },
+    "6": {
+      "HT_ROOF": 11.44254186022934,
+      "CANYON_HWR": 0.3423078769433027,
+      "WIND_HGT_CANYON": 5.72127093011467,
+      "WTLUNIT_ROOF": 0.22364225196008605,
+      "WTROAD_PERV": 0.5935698877148167,
+      "ALB_ROOF": 0.15196625963503824,
+      "ALB_WALL": 0.36234040420749786,
+      "ALB_IMPROAD": 0.14869322499948506,
+      "ALB_PERROAD": 0.13886047004233812,
+      "EM_ROOF": 0.9746563922728669,
+      "EM_WALL": 0.9698827340513839,
+      "EM_IMPROAD": 0.9746137104889939,
+      "EM_PERROAD": 0.9751755193608107
+    },
+    "8": {
+      "HT_ROOF": 15.937526769805373,
+      "CANYON_HWR": 0.35724173881933147,
+      "WIND_HGT_CANYON": 7.968763384902687,
+      "WTLUNIT_ROOF": 0.23173796117642065,
+      "WTROAD_PERV": 0.44128698179861603,
+      "ALB_ROOF": 0.16490970828432866,
+      "ALB_WALL": 0.39320208644331917,
+      "ALB_IMPROAD": 0.1507086426166018,
+      "ALB_PERROAD": 0.1378524682818757,
+      "EM_ROOF": 0.9725190165823355,
+      "EM_WALL": 0.9695851228822941,
+      "EM_IMPROAD": 0.9727161189897533,
+      "EM_PERROAD": 0.9738050889945361
+    },
+    "9": {
+      "HT_ROOF": 8.404240687688192,
+      "CANYON_HWR": 0.14659969051210983,
+      "WIND_HGT_CANYON": 4.202120343844096,
+      "WTLUNIT_ROOF": 0.12467677013861994,
+      "WTROAD_PERV": 0.7199053998795294,
+      "ALB_ROOF": 0.16463062526163932,
+      "ALB_WALL": 0.3925366554753427,
+      "ALB_IMPROAD": 0.16037853537070443,
+      "ALB_PERROAD": 0.14761771761395473,
+      "EM_ROOF": 0.974592408607572,
+      "EM_WALL": 0.9699999999999999,
+      "EM_IMPROAD": 0.9744532577180043,
+      "EM_PERROAD": 0.9750487946592609
+    }
+  },
+  "table_a3_fallbacks": {
+    "HT_ROOF": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "CANYON_HWR": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "WIND_HGT_CANYON": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "WTLUNIT_ROOF": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "WTROAD_PERV": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "ALB_ROOF": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "ALB_WALL": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "ALB_IMPROAD": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "ALB_PERROAD": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "EM_ROOF": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "EM_WALL": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "EM_IMPROAD": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ],
+    "EM_PERROAD": [
+      "1",
+      "4",
+      "7",
+      "10"
+    ]
+  },
+  "ht_roof_by_lcz": {
+    "1": 37.5,
+    "2": 23.53275430202484,
+    "3": 19.89211082458496,
+    "4": 37.5,
+    "5": 20.48254737854004,
+    "6": 11.44254186022934,
+    "7": 3.0,
+    "8": 15.937526769805373,
+    "9": 8.404240687688192,
+    "10": 10.0
+  }
+}

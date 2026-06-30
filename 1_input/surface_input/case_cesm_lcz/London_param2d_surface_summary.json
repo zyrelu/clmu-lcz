@@ -1,0 +1,113 @@
+{
+  "city": "London",
+  "lon": -0.13,
+  "lat": 51.51,
+  "param_mode": "param2d",
+  "lcz_fractions_percent": {
+    "1": 3.8253800322957847,
+    "2": 13.667242051339162,
+    "3": 0.42040202683891087,
+    "4": 10.724427863466786,
+    "5": 43.23180577983184,
+    "6": 26.039868589565117,
+    "7": 0.0,
+    "8": 0.7600645915696865,
+    "9": 0.0,
+    "10": 1.3308090650927111
+  },
+  "active_lcz_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "output_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_London_detailed_simyr2000_c250602param2d.nc",
+  "template_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_London_detailed_simyr2000_c240702cesm.nc",
+  "numurbl": 10,
+  "pct_urban_sum": 99.99999999999999,
+  "glcz": {
+    "glcz_tif": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/raw_data/GLCZ/lcz_filter_v3.tif",
+    "window_km": 10.0,
+    "half_px": 100,
+    "window_pixels": 201,
+    "urban_pixels": 35918,
+    "center_rowcol": [
+      31757,
+      189099
+    ],
+    "lcz_histogram_percent": {
+      "1": 3.8254,
+      "2": 13.6672,
+      "3": 0.4204,
+      "4": 10.7244,
+      "5": 43.2318,
+      "6": 26.0399,
+      "8": 0.7601,
+      "10": 1.3308
+    }
+  },
+  "usurf": {
+    "usurf_zip": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/raw_data/U-Surf/USurf_1km_geotiff_v1.1.zip",
+    "sampled_layers": [
+      "ALB_IMPROAD",
+      "ALB_PERROAD",
+      "ALB_ROOF",
+      "ALB_WALL",
+      "CANYON_HWR",
+      "EM_IMPROAD",
+      "EM_PERROAD",
+      "EM_ROOF",
+      "EM_WALL",
+      "HT_ROOF",
+      "WIND_HGT_CANYON",
+      "WTLUNIT_ROOF",
+      "WTROAD_PERV"
+    ]
+  },
+  "usurf_values": {
+    "HT_ROOF": 26.670032501220703,
+    "CANYON_HWR": 4.362713548841415,
+    "WIND_HGT_CANYON": 13.335016250610352,
+    "WTLUNIT_ROOF": 0.7693472700066205,
+    "WTROAD_PERV": 0.12255540727940753,
+    "ALB_ROOF": 0.09700187376436295,
+    "ALB_WALL": 0.11319688884459837,
+    "ALB_IMPROAD": 0.09797000388440788,
+    "ALB_PERROAD": 0.10341530593794851,
+    "EM_ROOF": 0.970035675269879,
+    "EM_WALL": 0.97,
+    "EM_IMPROAD": 0.970461778502536,
+    "EM_PERROAD": 0.9710021353725293
+  },
+  "usurf_scales": {
+    "HT_ROOF": 1.5402035642224494,
+    "CANYON_HWR": 6.190884156833914,
+    "WIND_HGT_CANYON": 1.5402035642224494,
+    "WTLUNIT_ROOF": 1.5982560308401457,
+    "WTROAD_PERV": 0.31111549360775914,
+    "ALB_ROOF": 0.40946598415173574,
+    "ALB_WALL": 0.3872749300871824,
+    "ALB_IMPROAD": 0.6997857420314847,
+    "ALB_PERROAD": 1.292691324224356,
+    "EM_ROOF": 1.0659732695273394,
+    "EM_WALL": 1.0777777777777775,
+    "EM_IMPROAD": 1.0664415148379516,
+    "EM_PERROAD": 1.0221075109184519
+  },
+  "ht_roof_by_lcz": {
+    "1": 57.75763365834185,
+    "2": 26.953562373892865,
+    "3": 10.011323167445921,
+    "4": 57.75763365834185,
+    "5": 26.953562373892865,
+    "6": 10.011323167445921,
+    "7": 4.6206106926673485,
+    "8": 10.011323167445921,
+    "9": 10.011323167445921,
+    "10": 15.402035642224494
+  }
+}

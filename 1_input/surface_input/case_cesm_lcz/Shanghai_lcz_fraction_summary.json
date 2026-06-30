@@ -1,0 +1,63 @@
+{
+  "source_lcz_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/visilization/lcz_Shanghai.tif",
+  "all_class_counts": {
+    "1": 4477,
+    "2": 7779,
+    "3": 4833,
+    "4": 76570,
+    "5": 36098,
+    "6": 106779,
+    "8": 100310,
+    "9": 24448,
+    "10": 6269,
+    "11": 1798,
+    "12": 3258,
+    "14": 130973,
+    "15": 1002,
+    "16": 603,
+    "17": 12190
+  },
+  "urban_lcz10_counts": {
+    "1": 4477,
+    "2": 7779,
+    "3": 4833,
+    "4": 76570,
+    "5": 36098,
+    "6": 106779,
+    "8": 100310,
+    "9": 24448,
+    "10": 6269
+  },
+  "urban_only_fraction_percent": {
+    "1": 1.2180224886618076,
+    "2": 2.116371887268305,
+    "3": 1.3148766333934592,
+    "4": 20.831802983434134,
+    "5": 9.820901450907735,
+    "6": 29.05053011320508,
+    "7": 0.0,
+    "8": 27.29055971357291,
+    "9": 6.651376770784872,
+    "10": 1.7055579587716936
+  },
+  "urban_pixel_count": 367563,
+  "all_valid_pixel_count": 517387,
+  "non_urban_pixel_count": 149824,
+  "output_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Shanghai_detailed_simyr2000_c240702cesm.nc",
+  "template_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/1_input/surface_input/case_cesm_lcz/surfdata_1x1_SG-Tel_detailed_simyr2000_c240702cesm.nc",
+  "lon": 121.28,
+  "lat": 31.13,
+  "numurbl": 10,
+  "pct_urban_sum": 100.0,
+  "active_lcz_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ]
+}

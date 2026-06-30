@@ -1,0 +1,70 @@
+{
+  "city": "Shanghai",
+  "center_lat": 31.13,
+  "center_lon": 121.28,
+  "buffer_km": 25.0,
+  "bbox": {
+    "west": 121.01764169496387,
+    "east": 121.54235830503613,
+    "south": 30.905422206252243,
+    "north": 31.354577793747755
+  },
+  "source_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/datasets/lcz/lcz_filter_v3.tif",
+  "clipped_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/lcz_Shanghai.tif",
+  "total_pixels": 292000,
+  "urban_pixel_count": 204287,
+  "non_urban_pixel_count": 87713,
+  "urban_fraction_of_total": 69.96130136986302,
+  "all_class_counts": {
+    "1 (Compact high-rise)": 3907,
+    "2 (Compact midrise)": 6491,
+    "3 (Compact low-rise)": 2112,
+    "4 (Open high-rise)": 50801,
+    "5 (Open midrise)": 25409,
+    "6 (Open low-rise)": 45607,
+    "8 (Large low-rise)": 60938,
+    "9 (Sparsely built)": 6958,
+    "10 (Heavy industry)": 2064,
+    "11 (Dense trees)": 1950,
+    "12 (Scattered trees)": 2040,
+    "14 (Low plants)": 78103,
+    "15 (Bare rock/paved)": 228,
+    "16 (Bare soil/sand)": 97,
+    "17 (Water)": 5295
+  },
+  "urban_lcz10_fractions_percent": {
+    "LCZ1 (Compact high-rise)": 1.9125054457699218,
+    "LCZ2 (Compact midrise)": 3.177392589836847,
+    "LCZ3 (Compact low-rise)": 1.03383964716306,
+    "LCZ4 (Open high-rise)": 24.867465869095927,
+    "LCZ5 (Open midrise)": 12.43789374752187,
+    "LCZ6 (Open low-rise)": 22.324964388336017,
+    "LCZ7 (Lightweight low-rise)": 0.0,
+    "LCZ8 (Large low-rise)": 29.8296024710334,
+    "LCZ9 (Sparsely built)": 3.40599254969724,
+    "LCZ10 (Heavy industry)": 1.0103432915457176
+  },
+  "lcz_pct_array": [
+    1.9125054457699218,
+    3.177392589836847,
+    1.03383964716306,
+    24.867465869095927,
+    12.43789374752187,
+    22.324964388336017,
+    0.0,
+    29.8296024710334,
+    3.40599254969724,
+    1.0103432915457176
+  ],
+  "active_lcz_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ]
+}

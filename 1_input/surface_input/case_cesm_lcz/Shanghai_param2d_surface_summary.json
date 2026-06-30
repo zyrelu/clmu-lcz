@@ -1,0 +1,111 @@
+{
+  "city": "Shanghai",
+  "lon": 121.28,
+  "lat": 31.13,
+  "param_mode": "param2d",
+  "lcz_fractions_percent": {
+    "1": 0.0,
+    "2": 0.3307841709152707,
+    "3": 0.9862830784170915,
+    "4": 24.095654285020636,
+    "5": 10.324107793153678,
+    "6": 29.087764020393298,
+    "7": 0.0,
+    "8": 34.75358096625394,
+    "9": 0.0,
+    "10": 0.4218256858460791
+  },
+  "active_lcz_classes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "output_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Shanghai_detailed_simyr2000_c250602param2d.nc",
+  "template_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Shanghai_detailed_simyr2000_c240702cesm.nc",
+  "numurbl": 10,
+  "pct_urban_sum": 99.99999999999999,
+  "glcz": {
+    "glcz_tif": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/raw_data/GLCZ/lcz_filter_v3.tif",
+    "window_km": 10.0,
+    "half_px": 100,
+    "window_pixels": 201,
+    "urban_pixels": 32952,
+    "center_rowcol": [
+      54444,
+      324252
+    ],
+    "lcz_histogram_percent": {
+      "2": 0.3308,
+      "3": 0.9863,
+      "4": 24.0957,
+      "5": 10.3241,
+      "6": 29.0878,
+      "8": 34.7536,
+      "10": 0.4218
+    }
+  },
+  "usurf": {
+    "usurf_zip": "/mnt/eps01-rds/Zhonghua_Group/UCSD/LCZ-PARAM2D/raw_data/U-Surf/USurf_1km_geotiff_v1.1.zip",
+    "sampled_layers": [
+      "ALB_IMPROAD",
+      "ALB_PERROAD",
+      "ALB_ROOF",
+      "ALB_WALL",
+      "CANYON_HWR",
+      "EM_IMPROAD",
+      "EM_PERROAD",
+      "EM_ROOF",
+      "EM_WALL",
+      "HT_ROOF",
+      "WIND_HGT_CANYON",
+      "WTLUNIT_ROOF",
+      "WTROAD_PERV"
+    ]
+  },
+  "usurf_values": {
+    "HT_ROOF": 26.041465759277344,
+    "CANYON_HWR": 0.5848235071007722,
+    "WIND_HGT_CANYON": 13.020732879638672,
+    "WTLUNIT_ROOF": 0.22529964492060767,
+    "WTROAD_PERV": 0.22516420097126547,
+    "ALB_ROOF": 0.14816841481533674,
+    "ALB_WALL": 0.1097333736090245,
+    "ALB_IMPROAD": 0.134174128099843,
+    "ALB_PERROAD": 0.13379885413073941,
+    "EM_ROOF": 0.9667088745411647,
+    "EM_WALL": 0.9667088745411647,
+    "EM_IMPROAD": 0.9667530817077379,
+    "EM_PERROAD": 0.9672508265973044
+  },
+  "usurf_scales": {
+    "HT_ROOF": 1.7181765807590907,
+    "CANYON_HWR": 1.2570803230246896,
+    "WIND_HGT_CANYON": 1.7181765807590907,
+    "WTLUNIT_ROOF": 0.4749738427537372,
+    "WTROAD_PERV": 0.5874657953773944,
+    "ALB_ROOF": 0.598387321155262,
+    "ALB_WALL": 0.36684107428409146,
+    "ALB_IMPROAD": 0.9583866292845926,
+    "ALB_PERROAD": 1.6724856766342424,
+    "EM_ROOF": 1.0623174445507304,
+    "EM_WALL": 1.074120971712405,
+    "EM_IMPROAD": 1.0623660238546568,
+    "EM_PERROAD": 1.0181587648392678
+  },
+  "ht_roof_by_lcz": {
+    "1": 64.4316217784659,
+    "2": 30.068090163284086,
+    "3": 11.16814777493409,
+    "4": 64.4316217784659,
+    "5": 30.068090163284086,
+    "6": 11.16814777493409,
+    "7": 5.154529742277273,
+    "8": 11.16814777493409,
+    "9": 11.16814777493409,
+    "10": 17.181765807590907
+  }
+}

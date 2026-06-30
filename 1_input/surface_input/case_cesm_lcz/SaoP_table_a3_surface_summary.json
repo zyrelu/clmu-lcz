@@ -1,0 +1,45 @@
+{
+  "city": "SaoP",
+  "lon": -46.63,
+  "lat": -23.55,
+  "param_mode": "table_a3",
+  "lcz_fractions_percent": {
+    "1": 0.15,
+    "2": 3.45,
+    "3": 45.11,
+    "4": 0.29,
+    "5": 5.33,
+    "6": 27.16,
+    "7": 0.0,
+    "8": 11.0,
+    "9": 7.51,
+    "10": 0.0
+  },
+  "active_lcz_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "output_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_SaoP_detailed_simyr2000_c240929cesm.nc",
+  "template_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_SaoP_detailed_simyr2000_c240702cesm.nc",
+  "local_background": false,
+  "numurbl": 10,
+  "pct_urban_sum": 100.00000000000001,
+  "ht_roof_by_lcz": {
+    "1": 37.5,
+    "2": 17.5,
+    "3": 6.5,
+    "4": 37.5,
+    "5": 17.5,
+    "6": 6.5,
+    "7": 3.0,
+    "8": 6.5,
+    "9": 6.5,
+    "10": 10.0
+  }
+}

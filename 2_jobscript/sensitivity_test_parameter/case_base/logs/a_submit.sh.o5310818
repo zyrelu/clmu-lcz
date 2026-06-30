@@ -1,0 +1,342 @@
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.cpl
+  2024-11-28 20:16:15 atm 
+Create namelist for component datm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cdeps/datm/cime_config/buildnml
+  2024-11-28 20:16:16 lnd 
+Create namelist for component clm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz//cime_config/buildnml
+  2024-11-28 20:16:16 ice 
+Create namelist for component sice
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sice/cime_config/buildnml
+  2024-11-28 20:16:16 ocn 
+Create namelist for component socn
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/socn/cime_config/buildnml
+  2024-11-28 20:16:16 rof 
+Create namelist for component srof
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/srof/cime_config/buildnml
+  2024-11-28 20:16:16 glc 
+Create namelist for component sglc
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sglc/cime_config/buildnml
+  2024-11-28 20:16:16 wav 
+Create namelist for component swav
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/swav/cime_config/buildnml
+  2024-11-28 20:16:16 esp 
+Create namelist for component sesp
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sesp/cime_config/buildnml
+  2024-11-28 20:16:16 cpl 
+Create namelist for component drv
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cmeps/cime_config/buildnml
+Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND']
+Checking that inputdata is available as part of case submission
+Checking server None with protocol None
+Client protocol None not enabled
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/ctsm.input_data_list'
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.cpl
+Check case OK
+Starting job script case.run
+Generating namelists for /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_spin/rest/2004-05-18-00000/rpointer.cpl
+  2024-11-28 20:16:21 atm 
+Create namelist for component datm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cdeps/datm/cime_config/buildnml
+  2024-11-28 20:16:21 lnd 
+Create namelist for component clm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz//cime_config/buildnml
+  2024-11-28 20:16:22 ice 
+Create namelist for component sice
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sice/cime_config/buildnml
+  2024-11-28 20:16:22 ocn 
+Create namelist for component socn
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/socn/cime_config/buildnml
+  2024-11-28 20:16:22 rof 
+Create namelist for component srof
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/srof/cime_config/buildnml
+  2024-11-28 20:16:22 glc 
+Create namelist for component sglc
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sglc/cime_config/buildnml
+  2024-11-28 20:16:22 wav 
+Create namelist for component swav
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/swav/cime_config/buildnml
+  2024-11-28 20:16:22 esp 
+Create namelist for component sesp
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sesp/cime_config/buildnml
+  2024-11-28 20:16:22 cpl 
+Create namelist for component drv
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cmeps/cime_config/buildnml
+Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND']
+-------------------------------------------------------------------------
+ - Prestage required restarts into /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run
+ - Case input data directory (DIN_LOC_ROOT) is /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/inputdata 
+ - Checking for required input datasets in DIN_LOC_ROOT
+-------------------------------------------------------------------------
+run command is mpirun  -np 1 /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/bld/cesm.exe   >> cesm.log.$LID 2>&1  
+cpl_logfile /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/drv.log.241128-201619
+Starting job script case.st_archive
+st_archive starting
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/cesm.log.241128-201619.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/logs/cesm.log.241128-201619.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/drv.log.241128-201619.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/logs/drv.log.241128-201619.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/med.log.241128-201619.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/logs/med.log.241128-201619.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/lnd.log.241128-201619.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/logs/lnd.log.241128-201619.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/atm.log.241128-201619.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/logs/atm.log.241128-201619.gz
+-------------------------------------------
+Archiving restarts for date date(2004, 5, 25, 0, 0, 0)
+-------------------------------------------
+Archiving restarts for datm (atm)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.datm.r.2004-05-25-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/rest/2004-05-25-00000/AU-Pre_sen_base.datm.r.2004-05-25-00000.nc
+Archiving restarts for clm (lnd)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.clm2.r.2004-05-25-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/rest/2004-05-25-00000/AU-Pre_sen_base.clm2.r.2004-05-25-00000.nc
+Copying /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.clm2.h0.2004-05-18-01800.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/rest/2004-05-25-00000/AU-Pre_sen_base.clm2.h0.2004-05-18-01800.nc
+ WARNING: /mnt/iusers01/fatpou01/sees01/a16404ys/privatemodules_packages/csf3/apps/gcc/netcdf/4.9.2/bin/ncdump -v locfnh /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.clm2.rh0.2004-05-25-00000.nc  failed rc=1
+    out=
+    err=/mnt/iusers01/fatpou01/sees01/a16404ys/privatemodules_packages/csf3/apps/gcc/netcdf/4.9.2/bin/ncdump: locfnh: No such variable
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.clm2.rh0.2004-05-25-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/rest/2004-05-25-00000/AU-Pre_sen_base.clm2.rh0.2004-05-25-00000.nc
+Archiving restarts for drv (cpl)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.cpl.r.2004-05-25-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/rest/2004-05-25-00000/AU-Pre_sen_base.cpl.r.2004-05-25-00000.nc
+Archiving restarts for dart (esp)
+Archiving history files for datm (atm)
+Archiving history files for clm (lnd)
+copying /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/AU-Pre_sen_base/run/AU-Pre_sen_base.clm2.h0.2004-05-18-01800.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/AU-Pre_sen_base/lnd/hist/AU-Pre_sen_base.clm2.h0.2004-05-18-01800.nc 
+Archiving history files for drv (cpl)
+Archiving history files for dart (esp)
+st_archive completed
+Submitted job case.run with id None
+Submitted job case.st_archive with id None
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.cpl
+  2024-11-28 20:16:54 atm 
+Create namelist for component datm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cdeps/datm/cime_config/buildnml
+  2024-11-28 20:16:54 lnd 
+Create namelist for component clm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz//cime_config/buildnml
+  2024-11-28 20:16:55 ice 
+Create namelist for component sice
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sice/cime_config/buildnml
+  2024-11-28 20:16:55 ocn 
+Create namelist for component socn
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/socn/cime_config/buildnml
+  2024-11-28 20:16:55 rof 
+Create namelist for component srof
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/srof/cime_config/buildnml
+  2024-11-28 20:16:55 glc 
+Create namelist for component sglc
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sglc/cime_config/buildnml
+  2024-11-28 20:16:55 wav 
+Create namelist for component swav
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/swav/cime_config/buildnml
+  2024-11-28 20:16:55 esp 
+Create namelist for component sesp
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sesp/cime_config/buildnml
+  2024-11-28 20:16:55 cpl 
+Create namelist for component drv
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cmeps/cime_config/buildnml
+Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND']
+Checking that inputdata is available as part of case submission
+Checking server None with protocol None
+Client protocol None not enabled
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/ctsm.input_data_list'
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.cpl
+Check case OK
+Starting job script case.run
+Generating namelists for /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_spin/rest/2006-10-14-00000/rpointer.cpl
+  2024-11-28 20:16:58 atm 
+Create namelist for component datm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cdeps/datm/cime_config/buildnml
+  2024-11-28 20:16:58 lnd 
+Create namelist for component clm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz//cime_config/buildnml
+  2024-11-28 20:16:58 ice 
+Create namelist for component sice
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sice/cime_config/buildnml
+  2024-11-28 20:16:58 ocn 
+Create namelist for component socn
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/socn/cime_config/buildnml
+  2024-11-28 20:16:58 rof 
+Create namelist for component srof
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/srof/cime_config/buildnml
+  2024-11-28 20:16:58 glc 
+Create namelist for component sglc
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sglc/cime_config/buildnml
+  2024-11-28 20:16:58 wav 
+Create namelist for component swav
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/swav/cime_config/buildnml
+  2024-11-28 20:16:58 esp 
+Create namelist for component sesp
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sesp/cime_config/buildnml
+  2024-11-28 20:16:58 cpl 
+Create namelist for component drv
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cmeps/cime_config/buildnml
+Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND']
+-------------------------------------------------------------------------
+ - Prestage required restarts into /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run
+ - Case input data directory (DIN_LOC_ROOT) is /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/inputdata 
+ - Checking for required input datasets in DIN_LOC_ROOT
+-------------------------------------------------------------------------
+run command is mpirun  -np 1 /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/bld/cesm.exe   >> cesm.log.$LID 2>&1  
+cpl_logfile /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/drv.log.241128-201657
+Starting job script case.st_archive
+st_archive starting
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/med.log.241128-201657.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/logs/med.log.241128-201657.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/drv.log.241128-201657.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/logs/drv.log.241128-201657.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/lnd.log.241128-201657.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/logs/lnd.log.241128-201657.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/cesm.log.241128-201657.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/logs/cesm.log.241128-201657.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/atm.log.241128-201657.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/logs/atm.log.241128-201657.gz
+-------------------------------------------
+Archiving restarts for date date(2006, 10, 21, 0, 0, 0)
+-------------------------------------------
+Archiving restarts for datm (atm)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.datm.r.2006-10-21-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/rest/2006-10-21-00000/US-Mi1_sen_base.datm.r.2006-10-21-00000.nc
+Archiving restarts for clm (lnd)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.clm2.r.2006-10-21-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/rest/2006-10-21-00000/US-Mi1_sen_base.clm2.r.2006-10-21-00000.nc
+Copying /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.clm2.h0.2006-10-14-01800.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/rest/2006-10-21-00000/US-Mi1_sen_base.clm2.h0.2006-10-14-01800.nc
+ WARNING: /mnt/iusers01/fatpou01/sees01/a16404ys/privatemodules_packages/csf3/apps/gcc/netcdf/4.9.2/bin/ncdump -v locfnh /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.clm2.rh0.2006-10-21-00000.nc  failed rc=1
+    out=
+    err=/mnt/iusers01/fatpou01/sees01/a16404ys/privatemodules_packages/csf3/apps/gcc/netcdf/4.9.2/bin/ncdump: locfnh: No such variable
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.clm2.rh0.2006-10-21-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/rest/2006-10-21-00000/US-Mi1_sen_base.clm2.rh0.2006-10-21-00000.nc
+Archiving restarts for drv (cpl)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.cpl.r.2006-10-21-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/rest/2006-10-21-00000/US-Mi1_sen_base.cpl.r.2006-10-21-00000.nc
+Archiving restarts for dart (esp)
+Archiving history files for datm (atm)
+Archiving history files for clm (lnd)
+copying /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Mi1_sen_base/run/US-Mi1_sen_base.clm2.h0.2006-10-14-01800.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Mi1_sen_base/lnd/hist/US-Mi1_sen_base.clm2.h0.2006-10-14-01800.nc 
+Archiving history files for drv (cpl)
+Archiving history files for dart (esp)
+st_archive completed
+Submitted job case.run with id None
+Submitted job case.st_archive with id None
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.cpl
+  2024-11-28 20:17:17 atm 
+Create namelist for component datm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cdeps/datm/cime_config/buildnml
+  2024-11-28 20:17:18 lnd 
+Create namelist for component clm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz//cime_config/buildnml
+  2024-11-28 20:17:19 ice 
+Create namelist for component sice
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sice/cime_config/buildnml
+  2024-11-28 20:17:19 ocn 
+Create namelist for component socn
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/socn/cime_config/buildnml
+  2024-11-28 20:17:19 rof 
+Create namelist for component srof
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/srof/cime_config/buildnml
+  2024-11-28 20:17:19 glc 
+Create namelist for component sglc
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sglc/cime_config/buildnml
+  2024-11-28 20:17:19 wav 
+Create namelist for component swav
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/swav/cime_config/buildnml
+  2024-11-28 20:17:19 esp 
+Create namelist for component sesp
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sesp/cime_config/buildnml
+  2024-11-28 20:17:19 cpl 
+Create namelist for component drv
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cmeps/cime_config/buildnml
+Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND']
+Checking that inputdata is available as part of case submission
+Checking server None with protocol None
+Client protocol None not enabled
+Loading input file list: 'Buildconf/cpl.input_data_list'
+Loading input file list: 'Buildconf/datm.input_data_list'
+Loading input file list: 'Buildconf/ctsm.input_data_list'
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.cpl
+Check case OK
+Starting job script case.run
+Generating namelists for /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base
+ - Prestaging REFCASE (/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000) to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.atm
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.lnd
+Copy rpointer /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_spin/rest/2012-12-24-00000/rpointer.cpl
+  2024-11-28 20:17:23 atm 
+Create namelist for component datm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cdeps/datm/cime_config/buildnml
+  2024-11-28 20:17:24 lnd 
+Create namelist for component clm
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz//cime_config/buildnml
+  2024-11-28 20:17:25 ice 
+Create namelist for component sice
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sice/cime_config/buildnml
+  2024-11-28 20:17:25 ocn 
+Create namelist for component socn
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/socn/cime_config/buildnml
+  2024-11-28 20:17:25 rof 
+Create namelist for component srof
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/srof/cime_config/buildnml
+  2024-11-28 20:17:25 glc 
+Create namelist for component sglc
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sglc/cime_config/buildnml
+  2024-11-28 20:17:25 wav 
+Create namelist for component swav
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/swav/cime_config/buildnml
+  2024-11-28 20:17:25 esp 
+Create namelist for component sesp
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/cime/CIME/non_py/src/components/stub_comps_nuopc/sesp/cime_config/buildnml
+  2024-11-28 20:17:25 cpl 
+Create namelist for component drv
+   Calling /mnt/iusers01/fatpou01/sees01/a16404ys/CESM/my_cesm_sandbox_ctsm5.1.dev166lcz/components/cmeps/cime_config/buildnml
+Writing nuopc_runconfig for components ['CPL', 'ATM', 'LND']
+-------------------------------------------------------------------------
+ - Prestage required restarts into /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run
+ - Case input data directory (DIN_LOC_ROOT) is /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/inputdata 
+ - Checking for required input datasets in DIN_LOC_ROOT
+-------------------------------------------------------------------------
+run command is mpirun  -np 1 /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/bld/cesm.exe   >> cesm.log.$LID 2>&1  
+cpl_logfile /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/drv.log.241128-201722
+Starting job script case.st_archive
+st_archive starting
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/lnd.log.241128-201722.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/logs/lnd.log.241128-201722.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/med.log.241128-201722.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/logs/med.log.241128-201722.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/atm.log.241128-201722.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/logs/atm.log.241128-201722.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/drv.log.241128-201722.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/logs/drv.log.241128-201722.gz
+moving /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/cesm.log.241128-201722.gz to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/logs/cesm.log.241128-201722.gz
+-------------------------------------------
+Archiving restarts for date date(2012, 12, 31, 0, 0, 0)
+-------------------------------------------
+Archiving restarts for datm (atm)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.datm.r.2012-12-31-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/rest/2012-12-31-00000/US-Wes_sen_base.datm.r.2012-12-31-00000.nc
+Archiving restarts for clm (lnd)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.clm2.r.2012-12-31-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/rest/2012-12-31-00000/US-Wes_sen_base.clm2.r.2012-12-31-00000.nc
+Copying /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.clm2.h0.2012-12-24-01800.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/rest/2012-12-31-00000/US-Wes_sen_base.clm2.h0.2012-12-24-01800.nc
+ WARNING: /mnt/iusers01/fatpou01/sees01/a16404ys/privatemodules_packages/csf3/apps/gcc/netcdf/4.9.2/bin/ncdump -v locfnh /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.clm2.rh0.2012-12-31-00000.nc  failed rc=1
+    out=
+    err=/mnt/iusers01/fatpou01/sees01/a16404ys/privatemodules_packages/csf3/apps/gcc/netcdf/4.9.2/bin/ncdump: locfnh: No such variable
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.clm2.rh0.2012-12-31-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/rest/2012-12-31-00000/US-Wes_sen_base.clm2.rh0.2012-12-31-00000.nc
+Archiving restarts for drv (cpl)
+copying file /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.cpl.r.2012-12-31-00000.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/rest/2012-12-31-00000/US-Wes_sen_base.cpl.r.2012-12-31-00000.nc
+Archiving restarts for dart (esp)
+Archiving history files for datm (atm)
+Archiving history files for clm (lnd)
+copying /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/US-Wes_sen_base/run/US-Wes_sen_base.clm2.h0.2012-12-24-01800.nc to /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sp/US-Wes_sen_base/lnd/hist/US-Wes_sen_base.clm2.h0.2012-12-24-01800.nc 
+Archiving history files for drv (cpl)
+Archiving history files for dart (esp)
+st_archive completed
+Submitted job case.run with id None
+Submitted job case.st_archive with id None

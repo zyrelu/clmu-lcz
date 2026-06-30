@@ -1,0 +1,13 @@
+utility.c(2245):ERROR:50: Cannot open file '/opt/apps/modules/libs/gcc/fftw3' for 'reading'
+WARNING: CLM is starting up from a cold state
+WARNING: CLM is starting up from a cold state
+WARNING: CLM is starting up from a cold state
+submit_jobs case.run
+Submit job case.run
+WARNING: CLM is starting up from a cold state
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive

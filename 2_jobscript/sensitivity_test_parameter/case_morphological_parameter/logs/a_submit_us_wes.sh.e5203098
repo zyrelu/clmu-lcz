@@ -1,0 +1,576 @@
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_0.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_1.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_2.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_3.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_4.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_5.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_6.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_7.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_8.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_9.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_10.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_11.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_12.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_13.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_14.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_15.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_16.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_17.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_18.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_19.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_20.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_21.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_22.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_23.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_24.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_25.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_26.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_27.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_28.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_29.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_30.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_31.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_32.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_33.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_34.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_35.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_36.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_37.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_38.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_39.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_40.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_41.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_42.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_43.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_44.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_45.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_46.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_47.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_48.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_49.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_50.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_51.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_52.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_53.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_54.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_55.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_56.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_57.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_58.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_59.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_60.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_61.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_62.nc’: No such file or directory
+submit_jobs case.run
+Submit job case.run
+No timing file found in run directory
+check for resubmit
+dout_s True 
+mach csf3 
+resubmit_num 0
+Submit job case.st_archive
+cp: cannot create regular file ‘/mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/archive/0project2/0sensitivity/US-Wes_sen_morp/US-Wes_sen_morp.clm2.h0.2012-12-24-01800_63.nc’: No such file or directory

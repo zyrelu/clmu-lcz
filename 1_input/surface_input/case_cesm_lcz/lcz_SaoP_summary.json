@@ -1,0 +1,70 @@
+{
+  "city": "SaoP",
+  "center_lat": -23.55,
+  "center_lon": -46.63,
+  "buffer_km": 25.0,
+  "bbox": {
+    "west": -46.87498190788438,
+    "east": -46.38501809211562,
+    "south": -23.774577793747756,
+    "north": -23.325422206252245
+  },
+  "source_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/datasets/lcz/lcz_filter_v3.tif",
+  "clipped_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/lcz_SaoP.tif",
+  "total_pixels": 272500,
+  "urban_pixel_count": 176549,
+  "non_urban_pixel_count": 95951,
+  "urban_fraction_of_total": 64.788623853211,
+  "all_class_counts": {
+    "1 (Compact high-rise)": 335,
+    "2 (Compact midrise)": 7765,
+    "3 (Compact low-rise)": 91565,
+    "4 (Open high-rise)": 627,
+    "5 (Open midrise)": 11184,
+    "6 (Open low-rise)": 37944,
+    "8 (Large low-rise)": 21124,
+    "9 (Sparsely built)": 6002,
+    "10 (Heavy industry)": 3,
+    "11 (Dense trees)": 77539,
+    "12 (Scattered trees)": 9905,
+    "14 (Low plants)": 944,
+    "15 (Bare rock/paved)": 258,
+    "16 (Bare soil/sand)": 301,
+    "17 (Water)": 7004
+  },
+  "urban_lcz10_fractions_percent": {
+    "LCZ1 (Compact high-rise)": 0.18974902151810547,
+    "LCZ2 (Compact midrise)": 4.398212394292803,
+    "LCZ3 (Compact low-rise)": 51.86378852329948,
+    "LCZ4 (Open high-rise)": 0.35514219848314066,
+    "LCZ5 (Open midrise)": 6.334785243756691,
+    "LCZ6 (Open low-rise)": 21.492050365620877,
+    "LCZ7 (Lightweight low-rise)": 0.0,
+    "LCZ8 (Large low-rise)": 11.964950240443164,
+    "LCZ9 (Sparsely built)": 3.399622767616922,
+    "LCZ10 (Heavy industry)": 0.0016992449688188547
+  },
+  "lcz_pct_array": [
+    0.18974902151810547,
+    4.398212394292803,
+    51.86378852329948,
+    0.35514219848314066,
+    6.334785243756691,
+    21.492050365620877,
+    0.0,
+    11.964950240443164,
+    3.399622767616922,
+    0.0016992449688188547
+  ],
+  "active_lcz_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ]
+}

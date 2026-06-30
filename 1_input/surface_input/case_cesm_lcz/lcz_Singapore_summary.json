@@ -1,0 +1,71 @@
+{
+  "city": "Singapore",
+  "center_lat": 1.35,
+  "center_lon": 103.82,
+  "buffer_km": 25.0,
+  "bbox": {
+    "west": 103.59535985293559,
+    "east": 104.0446401470644,
+    "south": 1.1254222062522459,
+    "north": 1.5745777937477543
+  },
+  "source_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/datasets/lcz/lcz_filter_v3.tif",
+  "clipped_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/lcz_Singapore.tif",
+  "total_pixels": 144070,
+  "urban_pixel_count": 90954,
+  "non_urban_pixel_count": 53116,
+  "urban_fraction_of_total": 63.13181092524467,
+  "all_class_counts": {
+    "1 (Compact high-rise)": 861,
+    "2 (Compact midrise)": 675,
+    "3 (Compact low-rise)": 4209,
+    "4 (Open high-rise)": 13091,
+    "5 (Open midrise)": 1158,
+    "6 (Open low-rise)": 30548,
+    "8 (Large low-rise)": 32652,
+    "9 (Sparsely built)": 4306,
+    "10 (Heavy industry)": 3454,
+    "11 (Dense trees)": 31757,
+    "12 (Scattered trees)": 8868,
+    "13 (Bush/scrub)": 2,
+    "14 (Low plants)": 5953,
+    "15 (Bare rock/paved)": 244,
+    "16 (Bare soil/sand)": 2008,
+    "17 (Water)": 4284
+  },
+  "urban_lcz10_fractions_percent": {
+    "LCZ1 (Compact high-rise)": 0.9466323636123755,
+    "LCZ2 (Compact midrise)": 0.742133386107263,
+    "LCZ3 (Compact low-rise)": 4.6276139587044,
+    "LCZ4 (Open high-rise)": 14.392989863007674,
+    "LCZ5 (Open midrise)": 1.2731710534995713,
+    "LCZ6 (Open low-rise)": 33.586208413043956,
+    "LCZ7 (Lightweight low-rise)": 0.0,
+    "LCZ8 (Large low-rise)": 35.899465663962005,
+    "LCZ9 (Sparsely built)": 4.7342612749301844,
+    "LCZ10 (Heavy industry)": 3.7975240231325724
+  },
+  "lcz_pct_array": [
+    0.9466323636123755,
+    0.742133386107263,
+    4.6276139587044,
+    14.392989863007674,
+    1.2731710534995713,
+    33.586208413043956,
+    0.0,
+    35.899465663962005,
+    4.7342612749301844,
+    3.7975240231325724
+  ],
+  "active_lcz_classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ]
+}

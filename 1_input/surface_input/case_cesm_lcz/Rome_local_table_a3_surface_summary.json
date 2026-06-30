@@ -1,0 +1,51 @@
+{
+  "city": "Rome",
+  "lon": 12.5,
+  "lat": 41.9,
+  "param_mode": "table_a3",
+  "lcz_fractions_percent": {
+    "1": 0.0,
+    "2": 5.99,
+    "3": 2.4,
+    "4": 0.16,
+    "5": 11.45,
+    "6": 41.91,
+    "7": 0.0,
+    "8": 18.19,
+    "9": 19.9,
+    "10": 0.0
+  },
+  "active_lcz_classes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "output_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Rome_detailed_simyr2000_c240929cesm.nc",
+  "template_surface": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/surfdata_1x1_Rome_detailed_simyr2000_c240702cesm.nc",
+  "local_background": true,
+  "global_grid_j": 140,
+  "global_grid_i": 10,
+  "global_nearest_lat": 41.93717277486909,
+  "global_nearest_lon": 12.5,
+  "SOIL_COLOR": 16.0,
+  "PCT_SAND_top": 43.0,
+  "global_surfdata": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/datasets/ucformer/nc/urbansurfacefeature/surfdata_0.9x1.25_hist_16pfts_Irrig_CMIP6_simyr2000_c190214.nc",
+  "numurbl": 10,
+  "pct_urban_sum": 100.0,
+  "ht_roof_by_lcz": {
+    "1": 37.5,
+    "2": 17.5,
+    "3": 6.5,
+    "4": 37.5,
+    "5": 17.5,
+    "6": 6.5,
+    "7": 3.0,
+    "8": 6.5,
+    "9": 6.5,
+    "10": 10.0
+  }
+}

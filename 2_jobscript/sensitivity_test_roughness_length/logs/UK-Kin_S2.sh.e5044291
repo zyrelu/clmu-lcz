@@ -1,0 +1,10 @@
+WARNING: CLM is starting up from a cold state
+WARNING: CLM is starting up from a cold state
+WARNING: CLM is starting up from a cold state
+submit_jobs case.run
+Submit job case.run
+WARNING: CLM is starting up from a cold state
+Exception from case_run: ERROR: RUN FAIL: Command 'mpirun  -np 1 /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/UK-Kin_S2/bld/cesm.exe   >> cesm.log.$LID 2>&1 ' failed
+See log file for details: /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/UK-Kin_S2/run/cesm.log.240705-140814
+Submit job case.st_archive
+Cannot find a UK-Kin_S2.cpl*.r.*.nc file in directory /mnt/iusers01/fatpou01/sees01/a16404ys/scratch/Projects/scratch/0project2/0sp/UK-Kin_S2/run 

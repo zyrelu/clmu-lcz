@@ -1,0 +1,69 @@
+{
+  "city": "Rome",
+  "center_lat": 41.9,
+  "center_lon": 12.5,
+  "buffer_km": 25.0,
+  "bbox": {
+    "west": 12.198274472719238,
+    "east": 12.801725527280762,
+    "south": 41.67542220625224,
+    "north": 42.124577793747754
+  },
+  "source_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/datasets/lcz/lcz_filter_v3.tif",
+  "clipped_tif": "/mnt/eps01-rds/Zhonghua_Group/MMT/yuzhang/code/clmu_lcz/1_input/surface_input/case_cesm_lcz/lcz_Rome.tif",
+  "total_pixels": 323348,
+  "urban_pixel_count": 164731,
+  "non_urban_pixel_count": 158617,
+  "urban_fraction_of_total": 50.94542103244801,
+  "all_class_counts": {
+    "2 (Compact midrise)": 4720,
+    "3 (Compact low-rise)": 3073,
+    "4 (Open high-rise)": 127,
+    "5 (Open midrise)": 9276,
+    "6 (Open low-rise)": 71863,
+    "8 (Large low-rise)": 20442,
+    "9 (Sparsely built)": 55181,
+    "10 (Heavy industry)": 49,
+    "11 (Dense trees)": 25293,
+    "12 (Scattered trees)": 41320,
+    "13 (Bush/scrub)": 38,
+    "14 (Low plants)": 85831,
+    "15 (Bare rock/paved)": 248,
+    "16 (Bare soil/sand)": 405,
+    "17 (Water)": 5482
+  },
+  "urban_lcz10_fractions_percent": {
+    "LCZ1 (Compact high-rise)": 0.0,
+    "LCZ2 (Compact midrise)": 2.8652773309213204,
+    "LCZ3 (Compact low-rise)": 1.8654655165087326,
+    "LCZ4 (Open high-rise)": 0.07709538581080672,
+    "LCZ5 (Open midrise)": 5.630998415598764,
+    "LCZ6 (Open low-rise)": 43.62445441355908,
+    "LCZ7 (Lightweight low-rise)": 0.0,
+    "LCZ8 (Large low-rise)": 12.409321864130005,
+    "LCZ9 (Sparsely built)": 33.49764160965453,
+    "LCZ10 (Heavy industry)": 0.029745463816767945
+  },
+  "lcz_pct_array": [
+    0.0,
+    2.8652773309213204,
+    1.8654655165087326,
+    0.07709538581080672,
+    5.630998415598764,
+    43.62445441355908,
+    0.0,
+    12.409321864130005,
+    33.49764160965453,
+    0.029745463816767945
+  ],
+  "active_lcz_classes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ]
+}
